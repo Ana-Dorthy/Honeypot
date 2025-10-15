@@ -1,0 +1,13 @@
+[Unit]
+Description=HONEPY SSH Honeypot
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/Users/anagoldina/Downloads/ssh_honeypy-main
+ExecStart=/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/bin/python /Users/anagoldina/Downloads/ssh_honeypy-main/honeypy.py -a 0.0.0.0 -p 22 --ssh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

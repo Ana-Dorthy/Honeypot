@@ -1,0 +1,7 @@
+127.0.0.1, testuser, testpass
+127.0.0.1, admin, admin
+127.0.0.1, root, password
+127.0.0.1, user, 123456
+127.0.0.1, test, test
+127.0.0.1, admin, deeboodah
+127.0.0.1, guest, guest

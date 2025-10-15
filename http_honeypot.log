@@ -1,0 +1,312 @@
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Serving Flask app 'web_honeypot'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.1.4:8080
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+127.0.0.1 - - [04/Oct/2025 13:06:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:06:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [04/Oct/2025 13:06:23] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:06:32] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:07:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:07:20] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:07:31] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:07:34] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/dashboard_data_parser.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/dashboard_data_parser.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+127.0.0.1 - - [04/Oct/2025 13:13:05] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:13:05] "POST /wp-admin-login HTTP/1.1" 200 -
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/dashboard_data_parser.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+127.0.0.1 - - [04/Oct/2025 13:14:06] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:14:09] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:14:11] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:14:14] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:15:00] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:15:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:15:19] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:15:23] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:15:25] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:15:26] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [04/Oct/2025 13:16:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 13:17:13] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2025 15:41:50] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [06/Oct/2025 15:40:22] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [06/Oct/2025 15:40:44] "POST /wp-admin-login HTTP/1.1" 200 -
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/ssh_honeypot.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+127.0.0.1 - - [06/Oct/2025 16:14:27] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [06/Oct/2025 16:14:29] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [06/Oct/2025 16:14:30] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [08/Oct/2025 16:20:37] "GET / HTTP/1.1" 200 -
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/dashboard_data_parser.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+127.0.0.1 - - [15/Oct/2025 15:33:11] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 15:33:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 15:34:01] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 15:34:15] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 16:53:53] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 16:54:02] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [15/Oct/2025 16:54:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 16:54:14] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 16:56:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 16:56:21] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:04:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:05:00] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:09:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:09:57] "[33mGET /Users/anagoldina/Downloads/ssh_honeypy-main/templates/public/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:36:40] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:40:08] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:40:08] "[33mGET /Users/anagoldina/Downloads/ssh_honeypy-main/templates/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:40:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:40:15] "[33mGET /Users/anagoldina/Downloads/ssh_honeypy-main/templates/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:40:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:40:17] "[33mGET /Users/anagoldina/Downloads/ssh_honeypy-main/templates/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:40:21] "[33mGET /Users/anagoldina/Downloads/ssh_honeypy-main/templates/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:40:25] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:42:20] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:42:20] "[33mGET /Users/anagoldina/Downloads/ssh_honeypy-main/static/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:42:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:42:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:42:48] "[33mGET /Users/anagoldina/Downloads/ssh_honeypy-main/static/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:42:57] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:43:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:43:45] "[33mGET /Users/anagoldina/Downloads/ssh_honeypy-main/static/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:43:46] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:44:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 17:44:23] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+127.0.0.1 - - [15/Oct/2025 17:44:23] "GET /static/Disney+_Hotstar_logo.svg.png HTTP/1.1" 200 -
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/dashboard_data_parser.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/ssh_honeypot.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/web_app.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+ * Detected change in '/Users/anagoldina/Downloads/ssh_honeypy-main/dashboard_data_parser.py', reloading
+[-] Running HTTP Wordpress Honeypot...
+[-] Running with default username of admin...
+[-] Running with default password of deeboodah...
+Port: 8080 Username: admin Password: deeboodah
+ * Restarting with stat
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/pkey.py:100: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "cipher": algorithms.TripleDES,
+/Users/anagoldina/Downloads/ssh_honeypy-main/honeypy_env/lib/python3.13/site-packages/paramiko/transport.py:259: CryptographyDeprecationWarning: TripleDES has been moved to cryptography.hazmat.decrepit.ciphers.algorithms.TripleDES and will be removed from cryptography.hazmat.primitives.ciphers.algorithms in 48.0.0.
+  "class": algorithms.TripleDES,
+ * Debugger is active!
+ * Debugger PIN: 872-597-909
+127.0.0.1 - - [15/Oct/2025 18:22:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 18:22:49] "[36mGET /static/Disney+_Hotstar_logo.svg.png HTTP/1.1[0m" 304 -
+127.0.0.1 - - [15/Oct/2025 18:29:16] "POST /wp-admin-login HTTP/1.1" 200 -
+127.0.0.1 - - [15/Oct/2025 18:29:19] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [15/Oct/2025 18:30:16] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [15/Oct/2025 18:30:18] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [15/Oct/2025 18:30:20] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [15/Oct/2025 18:30:21] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [15/Oct/2025 18:30:21] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
+127.0.0.1 - - [15/Oct/2025 18:30:21] "[31m[1mGET /wp-admin-login HTTP/1.1[0m" 405 -
